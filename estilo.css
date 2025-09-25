@@ -3,66 +3,145 @@ body{
     height: 100vh;
     margin: 0;
     padding: 0;
-    border: 0;
+    box-sizing: border-box;
 }
 .cabecalho{
     width: 100%;
     height: 20%;
-    background-color: aquamarine;
+    background-color: #ecf1a6;
 }
-.header{
-    display: flex;
-     width: 100vw;
-    height: 100vh;
-}
-
-.meio{
-    width: 80vw;
-    height: 80vh;
+main{
+    width: 100%;
+    height: 80%;
     display: flex;
 }
 .imgs{
-    width: 100%;
+    width: 25%;
     height: 100%;
 }
 .imgs2{
-    width: 100%;
+    width: 25%;
+
     height: 100%;
 }
 .left{
-    margin: 1%;
-    width: 23%;
-    height: 98%;
-    background-color: blue;
-}
-
-.img01{
-    margin: 1%;
     width: 25%;
-    height: 40%;
-    background-color: chartreuse;
+    height: 100%;
+    background-color: #5f89c9;
+}
+img{
+    width: 100%;
+    height: 100%;
+}
+.img01{
+    width: 100%;
+    height: 50%;
 }
 .img02{
-    margin: 1%;
-    width: 25%;
-    height: 40%;
-    background-color: deeppink;
+    width: 100%;
+    height: 50%;
 }
 .img03{
-    margin: 1%;
-    width: 25%;
-    height: 40%;
-    background-color: crimson;
+    width: 100%;
+    height: 50%;
 }
 .img04{
-    margin: 1%;
-    width: 25%;
-    height: 40%;
-    background-color: #ffe600;
+    width: 100%;
+    height: 50%;
 }
 .right{
-    margin: 1%;
-    width: 23%;
-    height: 98%;
-    background-color: hsl(0, 100%, 50%);
+    width: 25%;
+    height: 100%;
+    background-color: hwb(0 28% 8%);
+}
+
+@media (min-width: 720px) and (max-width: 1279px){
+    main{
+        flex-wrap: wrap;
+    }
+    .left{
+        background-color: #da56b2;
+        width: 100%;
+        height: 25%;
+    }
+    .right{
+        background-color: hsl(273, 51%, 28%);
+        width: 100%;
+        height: 25%;
+    }
+    .imgs{
+        width: 100vw;
+        height: 50%;
+        display: flex;
+    }
+    .img01{
+        width: 50%;
+        height: 100%;
+    }
+    .img02{
+        width: 50%;
+        height: 100%;
+    }
+    .imgs2{
+        width: 100vw;
+        height: 50%;
+        display: flex;
+    }
+    .img03{
+        width: 50%;
+        height: 100%;
+    }
+    .img04{
+        width: 50%;
+        height: 100%;
+    }
+}
+
+@media (max-width: 719px){
+    body{
+        background-color: #5f89c9;
+    }
+    main{
+        flex-wrap: wrap;
+    }
+    .left{
+        background-color: #da56b2;
+        width: 100%;
+        height: 25%;
+    }
+    .right{
+        background-color: hsl(273, 51%, 28%);
+        width: 100%;
+        height: 25%;
+    }
+    .imgs{
+        width: 100vw;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .img01{
+        width: 50%;
+        height: 100%;
+    }
+    .img02{
+        width: 50%;
+        height: 100%;
+    }
+    .imgs2{
+        width: 100vw;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .img03{
+        width: 50%;
+        height: 100%;
+    }
+    .img04{
+        width: 50%;
+        height: 100%;
+    }
 }
